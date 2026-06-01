@@ -1,4 +1,4 @@
-markdown_content = """# Privacy Policy for Nexus Seizure Tracker
+# Privacy Policy for Nexus Seizure Tracker
 
 **Effective Date:** May 24, 2026
 
